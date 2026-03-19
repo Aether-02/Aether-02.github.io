@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Therapists – GIRR</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f7faf7;
+            color: #333;
+        }
+
+        /* Header */
+        header {
+            background: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            padding: 15px 40px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #2b7a4b;
+        }
+
+        nav a {
+            margin-left: 25px;
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            color: #2b7a4b;
+        }
+
+        /* Layout */
+        .container {
+            max-width: 1200px;
+            margin: auto;
+            padding: 60px 20px;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 40px;
+            color: #1f5d38;
+        }
+
+        p {
+            text-align: center;
+            margin-top: 10px;
+            font-size: 18px;
+        }
+
+        /* Grid of therapists */
+        .therapist-grid {
+            margin-top: 50px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+        }
+
+        .card {
+            background: white;
+            width: 300px;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .photo {
+            width: 120px;
+            height: 120px;
+            background-color: #d8e8d8;
+            border-radius: 50%;
+            margin: auto;
+            margin-bottom: 20px;
+        }
+
+        .card h3 {
+            color: #2b7a4b;
+            margin-bottom: 8px;
+        }
+
+        .specialty {
+            font-style: italic;
+            color: #555;
+            margin-bottom: 15px;
+        }
+
+        .cta-btn {
+            margin-top: 15px;
+            padding: 12px 25px;
+            background: #2b7a4b;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .cta-btn:hover {
+            background: #23643d;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav>
+            <div class="logo">GIRR</div>
+            <div>
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="services.html">Services</a>
+                <a href="therapists.html">Therapists</a>
+                <a href="booking.html">Booking</a>
+                <a href="shop.html">Shop</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Content -->
+    <div class="container">
+        <h1>Meet Our Specialists</h1>
+        <p>Licensed, trained, experienced, and ready to help you heal and grow.</p>
+
+        <div class="therapist-grid">
+
+            <div class="card">
+                <div class="photo"></div>
+                <h3>Dr. Ivan Rejalde</h3>
+                <div class="specialty">Psychiatrist • 12 years experience</div>
+                <p>Specializes in anxiety disorders, depression, trauma, and medication management.</p>
+                <button class="cta-btn" onclick="window.location.href='booking.html'">Book Session</button>
+            </div>
+
+            <div class="card">
+                <div class="photo"></div>
+                <h3>Dr. Rho-anne Joyce Collado</h3>
+                <div class="specialty">Clinical Psychologist • 9 years experience</div>
+                <p>Expert in psychological assessments, CBT therapy, and behavioral management.</p>
+                <button class="cta-btn" onclick="window.location.href='booking.html'">Book Session</button>
+            </div>
+
+            <div class="card">
+                <div class="photo"></div>
+                <h3>Therapist: Gali Adrian Nones</h3>
+                <div class="specialty">Licensed Therapist • 7 years experience</div>
+                <p>Focuses on stress, emotional wellness, grief counseling, and family therapy.</p>
+                <button class="cta-btn" onclick="window.location.href='booking.html'">Book Session</button>
+            </div>
+
+            <div class="card">
+                <div class="photo"></div>
+                <h3>Therapist: Rhoann Benedict</h3>
+                <div class="specialty">Wellness Coach • 5 years experience</div>
+                <p>Helps with mindfulness, motivation, confidence building, and lifestyle improvements.</p>
+                <button class="cta-btn" onclick="window.location.href='booking.html'">Book Session</button>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>

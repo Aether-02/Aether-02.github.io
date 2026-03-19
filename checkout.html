@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | GIRR</title>
+    <style>
+        body { font-family: Arial, sans-serif; background: #f4f4f4; margin: 0; padding: 0; }
+        header { background: #0f9164; padding: 20px; color: white; text-align: center; }
+        nav a { margin: 0 15px; color: white; text-decoration: none; font-weight: bold; }
+
+        .container { width: 90%; max-width: 900px; margin: 30px auto; background: white; padding: 20px; border-radius: 10px; }
+
+        h2 { color: #0f9164; }
+
+        .section { margin-bottom: 25px; }
+        .section label { display: block; margin-top: 10px; }
+        .section input, .section select { width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 5px; margin-top: 5px; }
+
+        .summary-box { background: #eef5ff; padding: 15px; border-radius: 10px; }
+
+        .btn { background: #0f9164; color: white; padding: 12px 20px; border: none; border-radius: 5px; cursor: pointer; font-size: 16px; width: 100%; margin-top: 20px; }
+        .btn:hover { background: #35dcaf; }
+
+        footer { text-align: center; padding: 15px; background: #333; color: white; margin-top: 40px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>GIRR - Checkout</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="therapists.html">Therapists</a>
+        <a href="shop.html">Shop</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<div class="container">
+    <h2>Complete Your Booking</h2>
+
+    <div class="section">
+        <h3>Personal Information</h3>
+        <label>Full Name</label>
+        <input type="text" placeholder="Enter your full name" required>
+
+        <label>Email Address</label>
+        <input type="email" placeholder="Enter your email" required>
+
+        <label>Phone Number</label>
+        <input type="text" placeholder="09XX-XXX-XXXX" required>
+    </div>
+
+    <div class="section">
+        <h3>Payment Method</h3>
+        <label>Select Payment Option</label>
+        <select>
+            <option>GCash</option>
+            <option>PayPal</option>
+            <option>Credit/Debit Card</option>
+            <option>Online Wallet</option>
+        </select>
+
+        <label>Billing Address</label>
+        <input type="text" placeholder="Enter your billing address" required>
+    </div>
+
+    <div class="section summary-box">
+        <h3>Booking Summary</h3>
+        <p><strong>Service:</strong> Online Therapy Session</p>
+        <p><strong>Therapist:</strong> Dr. Jane Smith</p>
+        <p><strong>Date:</strong> January 15, 2026</p>
+        <p><strong>Time:</strong> 2:00 PM</p>
+        <p><strong>Total Payment:</strong> ₱850.00</p>
+    </div>
+
+    <button class="btn">Confirm & Pay</button>
+</div>
+
+<footer>
+    <p>© 2025 GIRR - Guidance, Improvement, Regulation, and Relief</p>
+</footer>
+
+</body>
+</html>

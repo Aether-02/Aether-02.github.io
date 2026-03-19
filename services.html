@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services – GIRR</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f7faf7;
+            color: #333;
+        }
+
+        
+        header {
+            background: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            padding: 15px 40px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #2b7a4b;
+        }
+
+        nav a {
+            margin-left: 25px;
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            color: #2b7a4b;
+        }
+
+        
+        .container {
+            max-width: 1200px;
+            margin: auto;
+            padding: 60px 20px;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 40px;
+            color: #1f5d38;
+        }
+
+        p {
+            text-align: center;
+            margin-top: 10px;
+            font-size: 18px;
+            line-height: 1.7;
+        }
+
+        
+        .service-grid {
+            margin-top: 50px;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: white;
+            width: 320px;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .card h3 {
+            color: #2b7a4b;
+        }
+
+        .card p {
+            text-align: justify;
+        }
+
+        .cta-btn {
+            margin-top: 20px;
+            padding: 12px 25px;
+            background: #2b7a4b;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .cta-btn:hover {
+            background: #23643d;
+        }
+    </style>
+</head>
+
+<body>
+
+  
+    <header>
+        <nav>
+            <div class="logo">GIRR</div>
+            <div>
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="services.html">Services</a>
+                <a href="therapists.html">Therapists</a>
+                <a href="booking.html">Booking</a>
+                <a href="shop.html">Shop</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+   
+    <div class="container">
+        <h1>Our Services</h1>
+        <p>Your mental wellness journey starts here. Explore the services offered by GIRR.</p>
+
+        <div class="service-grid">
+
+            <div class="card">
+                <h3>🧠 Mental Health Evaluations</h3>
+                <p>
+                    Get access to psychological and psychiatric assessments conducted through
+                    secure and confidential digital forms. Ideal for students, professionals, and
+                    individuals seeking clarity about their mental health.
+                </p>
+                <button class="cta-btn" onclick="window.location.href='booking.html'">Book Now</button>
+            </div>
+
+            <div class="card">
+                <h3>🎧 Therapy & Counseling Sessions</h3>
+                <p>
+                    Connect with licensed therapists for one-on-one virtual therapy sessions.
+                    Choose from different specialties such as anxiety, depression, trauma,
+                    stress management, and more.
+                </p>
+                <button class="cta-btn" onclick="window.location.href='booking.html'">Start Session</button>
+            </div>
+
+            <div class="card">
+                <h3>💬 Psychiatric Consultations</h3>
+                <p>
+                    Schedule online consultations with licensed psychiatrists for diagnosis,
+                    medication guidance, and mental health planning — without physical clinic visits.
+                </p>
+                <button class="cta-btn" onclick="window.location.href='booking.html'">Schedule Now</button>
+            </div>
+
+            <div class="card">
+                <h3>🛒 Wellness Shop</h3>
+                <p>
+                    Explore mental-health supportive products such as stress-relief tools,
+                    journals, self-help books, and calming accessories from our e-commerce store.
+                </p>
+                <button class="cta-btn" onclick="window.location.href='shop.html'">Visit Shop</button>
+            </div>
+
+            <div class="card">
+                <h3>📅 Personalized Care Plans</h3>
+                <p>
+                    Based on your evaluation results and therapy sessions, GIRR provides
+                    personalized recommendations to help you improve your emotional & mental well-being.
+                </p>
+                <button class="cta-btn" onclick="window.location.href='booking.html'">Create Your Plan</button>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>

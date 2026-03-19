@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking | GIRR</title>
+    <style>
+        body { font-family: Arial, sans-serif; background: #e9f0ff; margin: 0; padding: 0; }
+        .container { width: 100%; min-height: 100vh; display: flex; justify-content: center; align-items: center; padding: 20px; }
+        .booking-box { background: white; padding: 40px; width: 450px; border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+        h2 { text-align: center; color: #0f9164; margin-bottom: 25px; }
+        label { font-weight: bold; color: #333; }
+        input, select, textarea { width: 100%; padding: 12px; margin-top: 5px; margin-bottom: 15px; border-radius: 8px; border: 1px solid #ccc; }
+        .btn { width: 100%; background: #0f9164; color: white; padding: 12px; border: none; border-radius: 8px; cursor: pointer; font-size: 16px; }
+        .btn:hover { background: #35d38c; }
+        .links { text-align: center; margin-top: 15px; }
+        .links a { color: #0f9164; text-decoration: none; font-size: 14px; }
+        .links a:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="booking-box">
+        <h2>Book Your Session</h2>
+
+        <form>
+            <label>Full Name</label>
+            <input type="text" placeholder="Enter your full name" required>
+
+            <label>Email</label>
+            <input type="email" placeholder="Enter your email" required>
+
+            <label>Select Therapist</label>
+            <select required>
+                <option value="">-- Choose a Therapist --</option>
+                <option>Ivan Rejalde</option>
+                <option>Rho-Anne Joyce Collado</option>
+                <option>Gali Adrian Nones</option>
+                <option>Rhoann Benedict</option>
+            </select>
+
+            <label>Preferred Date</label>
+            <input type="date" required>
+
+            <label>Preferred Time</label>
+            <input type="time" required>
+
+            <label>Notes / Concerns</label>
+            <textarea placeholder="Any special notes..." rows="4"></textarea>
+
+            <button class="btn" type="submit">Book Now</button>
+        </form>
+
+        <div class="links">
+            <p><a href="index.html">Back to Home</a></p>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
